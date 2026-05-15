@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مسابقة لغات البرمجة | Code Quest</title>
+    <link rel="stylesheet" href="st.css">
+</head>
+<body>
+
+    <!-- القائمة العلوية -->
+    <header>
+        <div class="logo">Code Quest 2026</div>
+        <nav>
+            <ul>
+                <li><a href="#">الرئيسية</a></li>
+                <li><a href="#">عن المسابقة</a></li>
+                <li><a href="#">الجوائز</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- القسم الرئيسي -->
+    <section class="hero">
+        <h1>تحدي المبرمجين المبدعين</h1>
+        <p>انضم إلينا في أكبر مسابقة برمجية لاختبار مهاراتك في حل المشكلات وبناء الأنظمة.</p>
+        <div class="stats-bar">
+            <span><b>500+</b> مشترك</span>
+            <span><b>10</b> لغات برمجية</span>
+            <span><b>$5000</b> جوائز</span>
+        </div>
+    </section>
+
+    <!-- قسم لغات البرمجة -->
+    <section class="languages-section">
+        <h2>اختر لغتك لتعرف التفاصيل</h2>
+        <div class="lang-grid">
+            <div class="lang-card" onclick="showDetails('java')">
+                <div class="icon">☕</div>
+                <h3>Java</h3>
+            </div>
+            <div class="lang-card" onclick="showDetails('javascript')">
+                <div class="icon">📜</div>
+                <h3>JavaScript</h3>
+            </div>
+            <div class="lang-card" onclick="showDetails('python')">
+                <div class="icon">🐍</div>
+                <h3>Python</h3>
+            </div>
+            <div class="lang-card" onclick="showDetails('cpp')">
+                <div class="icon">⚙️</div>
+                <h3>C++</h3>
+            </div>
+        </div>
+
+        <!-- صندوق عرض التفاصيل -->
+        <div id="details-box" class="details-box">
+            <h3 id="lang-title">اضغط على لغة لعرض التفاصيل</h3>
+            <p id="lang-desc">هنا سيظهر شرح المسابقة الخاص بكل لغة برمجية تختارها.</p>
+        </div>
+    </section>
+
+    <script src="st.js"></script>
+</body>
+</html>
